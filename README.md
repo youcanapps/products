@@ -16,3 +16,5 @@ Public privacy policies and support pages for apps by Kyle KIM. English is the d
 Keep each product in its own folder and add its materials to this index. GitHub Pages publishes from the root of `main`. After publishing, check the URLs without signing in. Keep any URL already used in an app or App Store listing stable.
 
 The language navigation lists English first and the other locales by language code: Japanese, Korean, Simplified Chinese, Traditional Chinese. A page that is added in a new language must be added to every product's navigation in the same order.
+
+The page navigation lists Privacy Policy first and Support second on every page. The current page keeps its slot and is marked with `aria-current="page"`, so the two links never trade places when you move between them.
